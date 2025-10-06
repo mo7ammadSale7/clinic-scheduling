@@ -92,16 +92,21 @@ The application will be available at `http://localhost:3000`
 
 ## 📚 Documentation
 
+> **📋 Quick Links**: For detailed API reference, see [API_DOCUMENTATION.md](API_DOCUMENTATION.md). For practical examples and usage scenarios, see [example-usage.md](example-usage.md).
+
 ### Interactive API Documentation
+
 - **Swagger UI**: `http://localhost:3000/api/docs`
 - Comprehensive API documentation with examples and schemas
 
 ### Additional Documentation
-- **[API Documentation](API_DOCUMENTATION.md)**: Complete API reference with all endpoints
-- **[Usage Examples](EXAMPLES.md)**: Detailed examples and use cases
-- **[Example Usage](example-usage.md)**: Basic usage examples
+
+- **[📖 Complete API Documentation](API_DOCUMENTATION.md)**: Comprehensive API reference with all endpoints, data models, business rules, and detailed examples
+- **[🚀 Example Usage Guide](example-usage.md)**: Step-by-step examples showing how to use the system with practical scenarios and curl commands
 
 ## API Documentation
+
+> **📖 For complete API reference**: See [API_DOCUMENTATION.md](API_DOCUMENTATION.md) for detailed endpoint documentation, data models, business rules, and comprehensive examples.
 
 ### Core Endpoint: Available Slots
 
@@ -314,6 +319,8 @@ src/
        "clinicId": 1
      }'
    ```
+
+> **💡 For more comprehensive examples**: See [example-usage.md](example-usage.md) for detailed scenarios including parallel services, different service types, and complete workflow examples.
 
 ## Database Management
 
